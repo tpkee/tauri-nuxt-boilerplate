@@ -1,75 +1,36 @@
-# Nuxt Minimal Starter
+# Tauri + Nuxt Scaffold
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A desktop application scaffold using Tauri 2 and Nuxt 4.
 
 ## Setup
 
-Make sure to install dependencies:
-
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+## Development
 
-Start the development server on `http://localhost:3000`:
+Run the Tauri app:
+```bash
+pnpm dev:tauri
+```
+
+Run web only:
+```bash
+pnpm dev:web
+```
+
+## Build
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+pnpm build:tauri
 ```
 
-## Production
+## Stack
 
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+- Tauri 2
+- Nuxt 4
+- Vue 3
+- Tailwind CSS 4
+- TypeScript
+- i18n
